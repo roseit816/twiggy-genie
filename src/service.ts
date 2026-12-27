@@ -45,7 +45,7 @@ export function search(u: User, f: Filters) {
     const dishes = all("SELECT * FROM dishes WHERE restaurant_id=?", r.id)
       .filter(d => !blocked(u, d, f.exclude_allergens) && (!f.veg_only || d.veg_type === "veg")
         && d.price <= (f.max_price ?? Infinity) && d.spice >= (f.min_spice ?? 0) && d.spice <= (f.max_spice ?? 5)
-        && (!f.query || d.name.toLowerCase().includes(f.query.toLowerCase())))
+        && (!f.query || f.query.toLowerCase().split(" ").every(w => d.name.toLowerCase().includes(w))))
       .map(d => view(u, r, d))
       .filter(d => d.eta_minutes <= (f.max_eta ?? Infinity))
       .sort((a, b) => b.rating - a.rating);

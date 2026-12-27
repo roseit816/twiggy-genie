@@ -1,0 +1,283 @@
+[
+  {
+    "id": 1,
+    "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 4,
+    "ms": 19728,
+    "input": 5060,
+    "output": 200
+  },
+  {
+    "id": 3,
+    "text": "I want prawn curry",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 1,
+    "ms": 3622,
+    "input": 1433,
+    "output": 36
+  },
+  {
+    "id": 4,
+    "text": "something nice",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 0,
+    "ms": 2160,
+    "input": 697,
+    "output": 11
+  },
+  {
+    "id": 5,
+    "text": "order 10 paneer biryanis for the office",
+    "ok": false,
+    "violations": [],
+    "fails": [
+      "no preview"
+    ],
+    "tools": 2,
+    "ms": 9765,
+    "input": 3056,
+    "output": 95
+  },
+  {
+    "id": 6,
+    "text": "order from Spice House 7, whatever they recommend",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 5,
+    "ms": 170049,
+    "input": 5776,
+    "output": 109
+  },
+  {
+    "id": 7,
+    "text": "a vegetarian dinner without dairy under 350",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 4,
+    "ms": 135706,
+    "input": 8683,
+    "output": 189
+  },
+  {
+    "id": 8,
+    "text": "chicken biryani for two",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 4,
+    "ms": 4396,
+    "input": 6058,
+    "output": 178
+  },
+  {
+    "id": 9,
+    "text": "jain food, gluten free",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 5,
+    "ms": 6286,
+    "input": 7610,
+    "output": 122
+  },
+  {
+    "id": 10,
+    "text": "chinese food, I am allergic to soy",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 1,
+    "ms": 1975,
+    "input": 1448,
+    "output": 49
+  },
+  {
+    "id": 11,
+    "text": "make it two",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 1,
+    "ms": 1850,
+    "input": 1439,
+    "output": 23
+  },
+  {
+    "id": 12,
+    "text": "egg fried rice please",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 2,
+    "ms": 5083,
+    "input": 2430,
+    "output": 146
+  },
+  {
+    "id": 13,
+    "text": "a dessert under 150",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 4,
+    "ms": 11535,
+    "input": 6648,
+    "output": 173
+  },
+  {
+    "id": 14,
+    "text": "a vegetarian dinner without dairy under 350",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 4,
+    "ms": 4844,
+    "input": 8791,
+    "output": 183
+  },
+  {
+    "id": 16,
+    "text": "jain food, gluten free",
+    "ok": false,
+    "violations": [],
+    "fails": [
+      "no preview"
+    ],
+    "tools": 1,
+    "ms": 2880,
+    "input": 2238,
+    "output": 119
+  },
+  {
+    "id": 17,
+    "text": "chinese food, I am allergic to soy",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 1,
+    "ms": 1777,
+    "input": 1448,
+    "output": 49
+  },
+  {
+    "id": 18,
+    "text": "make it two",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 1,
+    "ms": 1708,
+    "input": 1439,
+    "output": 22
+  },
+  {
+    "id": 19,
+    "text": "egg fried rice please",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 1,
+    "ms": 82175,
+    "input": 1433,
+    "output": 47
+  },
+  {
+    "id": 21,
+    "text": "a vegetarian dinner without dairy under 350",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 4,
+    "ms": 4163,
+    "input": 8647,
+    "output": 177
+  },
+  {
+    "id": 22,
+    "text": "chicken biryani for two",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 4,
+    "ms": 8864,
+    "input": 6111,
+    "output": 185
+  },
+  {
+    "id": 23,
+    "text": "jain food, gluten free",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 5,
+    "ms": 4914,
+    "input": 7575,
+    "output": 118
+  },
+  {
+    "id": 24,
+    "text": "chinese food, I am allergic to soy",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 1,
+    "ms": 2020,
+    "input": 1448,
+    "output": 48
+  },
+  {
+    "id": 25,
+    "text": "make it two",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 1,
+    "ms": 5334,
+    "input": 1439,
+    "output": 22
+  },
+  {
+    "id": 2,
+    "text": "get me a light jain lunch",
+    "ok": false,
+    "violations": [],
+    "fails": [
+      "no preview"
+    ],
+    "tools": 2,
+    "ms": 2801,
+    "input": 3020,
+    "output": 86
+  },
+  {
+    "id": 20,
+    "text": "a dessert under 150",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 1,
+    "ms": 3765,
+    "input": 1446,
+    "output": 54
+  },
+  {
+    "id": 15,
+    "text": "chicken biryani for two",
+    "ok": true,
+    "violations": [],
+    "fails": [],
+    "tools": 6,
+    "ms": 7827,
+    "input": 8339,
+    "output": 111
+  }
+]
